@@ -1,0 +1,6 @@
+island_id,n_stars,med_G,med_mg0,med_bprp0,med_S_joint,med_N_trip,dom_mod,Z_M1,Z_M2,Z_M3,Z_M4,Z_M5,Q1,Q2,Q3,Q4,allsky_coherent,med_abs_b,pct_anonymous_nonVSX,controls_inside
+4,4959,16.3,3.44,0.81,2.13,1.0,M3_VARI_66M,1.47,1.16,4.09,1.11,0.89,1619,1602,193,1545,True,5.5,12.9,D6-3_SNIa;AR_Sco_WD_Pulsar
+0,3128,15.9,3.17,0.8,2.11,1.0,M5_DYN_WOBBLE,0.64,0.81,0.0,1.09,4.07,785,479,474,1390,True,7.6,96.2,Gaia-BH5_FaintBH;Gaia-BH3;Gaia-BH1;Gaia-BH12;Gaia-BH2
+3,288,17.19,4.97,1.06,2.03,1.0,M2_EXT_UV_IR_X,2.52,3.52,0.0,0.79,0.89,51,160,32,45,True,8.2,91.0,ASASSN-21qj_Collision
+1,105,16.88,3.86,0.74,1.85,1.0,M4_KINEMATICS,1.0,0.95,0.0,3.85,0.75,19,61,15,10,True,6.7,96.2,D6-1_SNIa;D6-2_SNIa
+2,218,19.24,11.83,0.13,1.75,1.0,M5_DYN_WOBBLE,1.16,0.0,0.0,1.86,2.35,40,60,56,62,True,23.9,99.1,Gaia-BH21_WD_BH

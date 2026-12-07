@@ -1,0 +1,10 @@
+source_id,category,phot_g_mean_mag,metric_trigger,forensic_proof
+2121513531246427392,ARTIFACT_TRAP_DR4_LOW_SNR_RVS,14.45,RV=+904.8+/-12.4 km/s (v_tan=55 km/s),"rv_expected_sig_to_noise=2.45, rv_single_outlier_prob=0.24, BP-RP=-0.46 hot subdwarf featureless Ca II triplet -> phantom RVS velocity"
+2013579766155060992,ARTIFACT_TRAP_DR4_LOW_SNR_RVS,16.35,RV=+656.1+/-13.3 km/s (v_tan=72 km/s),"rv_expected_sig_to_noise=1.54, rv_single_outlier_prob=0.30, grvs_mag=14.94 -> low-SNR RVS template noise lock"
+184273613332171776,ARTIFACT_TRAP_DR4_LOW_SNR_RVS,16.31,RV=+848.0+/-14.5 km/s (v_tan=47 km/s),"rv_expected_sig_to_noise=1.29, rv_single_outlier_prob=0.16, grvs_mag=15.04 -> phantom RVS (though optical ZTF dr=0.63 mag variability is real)"
+205252368208255488,ARTIFACT_TRAP_DR4_LOW_SNR_RVS,16.91,RV=+573.8+/-21.7 km/s (v_tan=3 km/s),"rv_expected_sig_to_noise=1.29, rv_single_outlier_prob=0.40, DR3 RUWE=9.06 -> phantom RVS on high-RUWE variable"
+2634891448876582656,ARTIFACT_TRAP_ALLWISE_W3_SINGLE_FRAME,15.31,AllWISE W1-W3=+7.52 mag (Z_M2=15.0),"AllWISE w3m=2, w3nm=1, w3rchi2=484.3, w4snr=0.2 -> single-frame asteroid or cosmic-ray hit in cryogenic W3"
+5537207116597208192,ARTIFACT_TRAP_CATWISE_BRIGHT_SAT,12.81,CatWISE w1rchi2_pm=29.17 (Z_M2=4.87),"W1=9.50 (CatWISE) vs 9.90 (AllWISE, offset -0.40 mag), AllWISE var_flg=110n -> known CatWISE bright-end W1<9.8 PSF saturation inflation"
+357472945550287872,ARTIFACT_TRAP_CATWISE_BRIGHT_SAT,12.21,CatWISE w1rchi2_pm=21.87 (Z_M2=4.75),"W1=9.36 (CatWISE) vs 9.74 (AllWISE, offset -0.38 mag) -> CatWISE bright-end W1<9.8 PSF saturation systematic"
+3348188519201136896,BLIND_REDISCOVERY_PUBLISHED_CV,19.24,eRASS1 4.71e-13 @ 1.97 arcsec + ZTF dr=1.442 mag,"Blindly recovered 1eRASS J054726.8+154051 (published eROSITA+ZTF CV not yet in VSX); credited as validation, excluded from Gold-12"
+2514890646742095872,BLIND_REDISCOVERY_AS020_WD_BINARY,19.28,"WD P=1519.5 d, f(M)=0.691 Msun (Z_M5=4.88)",m1_ref=WD binary already inside AS-020 scope; excluded from Gold-12 to enforce zero study overlap

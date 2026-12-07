@@ -1,0 +1,66 @@
+{
+  "study_id": "AS-026",
+  "file_count": 15,
+  "files": {
+    "data/as026_artifact_traps_and_rediscoveries.csv": {
+      "bytes": 2046,
+      "sha256": "bf00eebdd4e55ef75536538642db01fcef3c85d935a2de29dfce9079538c33b3"
+    },
+    "data/as026_gold_12_discoveries.csv": {
+      "bytes": 5863,
+      "sha256": "97936a28775622db589bdb3439599ef99a06ecbb24a0f77f47f109a6543f35f7"
+    },
+    "data/as026_summary_metrics.json": {
+      "bytes": 870,
+      "sha256": "77849087b39b9261d13bc71347255e8c87819928407cadf4c5586b8cba3e4361"
+    },
+    "data/wz5_allsky_weird_islands.csv": {
+      "bytes": 805,
+      "sha256": "826065f99421b1e4b529c6f9fa96dc19da2426ad5718f5dc259bd266764fee82"
+    },
+    "data/wz5_blind_20_controls_scorecard.csv": {
+      "bytes": 5570,
+      "sha256": "51f095fbd384d2927d2c22844576b59a9185de3830af3012e8084608bb70ffde"
+    },
+    "data/wz5_stage5_combined_autopsy.csv": {
+      "bytes": 45407,
+      "sha256": "90dfafbe01a29a4dd009fa6397353242d444f20a18562974b828b11128034235"
+    },
+    "data/wz5_synthetic_7class_benchmark.csv": {
+      "bytes": 711,
+      "sha256": "a02c26040340312aa2b3b21617e8a29587dd712351824c7b756d38203d85b8fc"
+    },
+    "data/wz5_v4_vs_v5_controls_comparison.csv": {
+      "bytes": 3358,
+      "sha256": "3bad756c29baed787d76c5a02a25444e73ad9fc8e4f14174a84fcef3e29fcb4c"
+    },
+    "data/wz5_v4_vs_v5_synthetic_comparison.csv": {
+      "bytes": 928,
+      "sha256": "76b63299f0d1c03af4a77ead02943e7e3a5bf66101b7950f232e1635f3b156e1"
+    },
+    "figures/fig1_weirdzone_v5_architecture_and_benchmarks.png": {
+      "bytes": 590845,
+      "sha256": "fd9c498e4b1876f87626d6d99a57f75e81a526bd5e5f0933f86600171dcc15ef"
+    },
+    "figures/fig2_weirdzone_v5_five_islands_and_discoveries.png": {
+      "bytes": 2181996,
+      "sha256": "42e1a72c6fcc292f4655fe65287d0eeab9769e8b810c78eedbc55c7893959539"
+    },
+    "figures/gold12_cutout_contact_sheet.png": {
+      "bytes": 1557453,
+      "sha256": "c83ce78a2b8c4f4152c24cd4ed06eddd0f39cd187586e4f3f34bb650827290c1"
+    },
+    "LICENSE": {
+      "bytes": 48,
+      "sha256": "0f7714e1ff333dc8d754976161039073a252ad97375d4b145b34cea28a642721"
+    },
+    "README.md": {
+      "bytes": 2701,
+      "sha256": "0574ed948bcf3d7edd329c3d52466194179336c2a2ad10f3052343b8984eaae0"
+    },
+    "verify_as026.py": {
+      "bytes": 8158,
+      "sha256": "4c688bccc1f94565e4e5cad3224a92c1ee0bc5b047758d791e889d93c0d9fb6a"
+    }
+  }
+}
