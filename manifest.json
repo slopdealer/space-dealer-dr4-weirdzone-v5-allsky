@@ -3,40 +3,40 @@
   "file_count": 15,
   "files": {
     "data/as026_artifact_traps_and_rediscoveries.csv": {
-      "bytes": 2046,
-      "sha256": "bf00eebdd4e55ef75536538642db01fcef3c85d935a2de29dfce9079538c33b3"
+      "bytes": 2036,
+      "sha256": "ef5fe2492aef836f62fbc2a48a0053a9378dfd7721e8e1d4bced3aa9ba373bae"
     },
     "data/as026_gold_12_discoveries.csv": {
-      "bytes": 5863,
-      "sha256": "97936a28775622db589bdb3439599ef99a06ecbb24a0f77f47f109a6543f35f7"
+      "bytes": 5850,
+      "sha256": "491c8601bcb07d29b8adf7e6d273d91121b642adccd8638c4eb36416c37757bf"
     },
     "data/as026_summary_metrics.json": {
-      "bytes": 870,
-      "sha256": "77849087b39b9261d13bc71347255e8c87819928407cadf4c5586b8cba3e4361"
+      "bytes": 845,
+      "sha256": "e2e2e600428f7ab2f999aa851d0f722eeed6a99195178a5c337ae72e639d8150"
     },
     "data/wz5_allsky_weird_islands.csv": {
-      "bytes": 805,
-      "sha256": "826065f99421b1e4b529c6f9fa96dc19da2426ad5718f5dc259bd266764fee82"
+      "bytes": 799,
+      "sha256": "aaf9fd37f9d761cf47eb9741c47bce5dbd983ca5839568751eb64438d8125923"
     },
     "data/wz5_blind_20_controls_scorecard.csv": {
-      "bytes": 5570,
-      "sha256": "51f095fbd384d2927d2c22844576b59a9185de3830af3012e8084608bb70ffde"
+      "bytes": 5549,
+      "sha256": "07428bde0fedb0d37f691394a5a1fc8ab122934633ff527ee97749d1902e031f"
     },
     "data/wz5_stage5_combined_autopsy.csv": {
-      "bytes": 45407,
-      "sha256": "90dfafbe01a29a4dd009fa6397353242d444f20a18562974b828b11128034235"
+      "bytes": 45296,
+      "sha256": "aa4fd29549b0375db4c41e22bcb33e479dc4b9451555702b73309db4f8e827f6"
     },
     "data/wz5_synthetic_7class_benchmark.csv": {
-      "bytes": 711,
-      "sha256": "a02c26040340312aa2b3b21617e8a29587dd712351824c7b756d38203d85b8fc"
+      "bytes": 703,
+      "sha256": "41bc5f75a503af5f16c60a9ab33bc4037c0e9768e78678c49e12dfe7cc9b1330"
     },
     "data/wz5_v4_vs_v5_controls_comparison.csv": {
-      "bytes": 3358,
-      "sha256": "3bad756c29baed787d76c5a02a25444e73ad9fc8e4f14174a84fcef3e29fcb4c"
+      "bytes": 3342,
+      "sha256": "bda33469742fb17e3b8fce26013640a67c1fb2ee9c108ac0e508f384014a9e30"
     },
     "data/wz5_v4_vs_v5_synthetic_comparison.csv": {
-      "bytes": 928,
-      "sha256": "76b63299f0d1c03af4a77ead02943e7e3a5bf66101b7950f232e1635f3b156e1"
+      "bytes": 920,
+      "sha256": "215d207d246f17da0413ca158aa807072d13dadcbf6094927eb833661bf28c87"
     },
     "figures/fig1_weirdzone_v5_architecture_and_benchmarks.png": {
       "bytes": 590845,
@@ -51,16 +51,16 @@
       "sha256": "c83ce78a2b8c4f4152c24cd4ed06eddd0f39cd187586e4f3f34bb650827290c1"
     },
     "LICENSE": {
-      "bytes": 48,
-      "sha256": "0f7714e1ff333dc8d754976161039073a252ad97375d4b145b34cea28a642721"
+      "bytes": 45,
+      "sha256": "745e9385127c1be7f65d45d1a7c139a71e2ec797f338f41b0d60ac5078e59e4d"
     },
     "README.md": {
-      "bytes": 7001,
-      "sha256": "b5858cc4e9dea49583f7e7ee7bafd08739089f86968a7e7a78e74ee9ec3f0a33"
+      "bytes": 19621,
+      "sha256": "1dfac2fdac79906f3084d5cdd6b0d3b4ca54cbb9eb5da880187e8eddb4084ed5"
     },
     "verify_as026.py": {
-      "bytes": 8158,
-      "sha256": "4c688bccc1f94565e4e5cad3224a92c1ee0bc5b047758d791e889d93c0d9fb6a"
+      "bytes": 8022,
+      "sha256": "8f5ec60e144e521c2f69ea2cd23b8d016da9b6ec782c3b0c26191f59dd1ba2db"
     }
   }
 }
