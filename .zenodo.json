@@ -1,0 +1,28 @@
+{
+  "title": "Twelve All-Sky Gaia DR4 Multi-Frontier Discoveries: Dormant Neutron-Star and Mass-Gap Binaries, Western eRASS1 X-Ray Companions, Five Weird Islands, and Three Multi-Archive Artifact Traps (AS-026)",
+  "upload_type": "dataset",
+  "description": "Open-data reproducibility archive for Space Dealer Astronomy Study AS-026 (Slop Dealer Research Institute, Perth, WA, Australia). Extending our multi-archive Gaia DR4 search across the full bright-to-faint sky (G = 10.0-19.5, 206,105 stars across all four Galactic quadrants, more than doubling eROSITA eRASS1 X-ray coverage to 419 matches) yields 12 visually verified brand-new discoveries (strictly non-VSX and zero overlap with AS-020 or AS-025), resolves five coherent all-sky Weird Islands (0.2% clustering noise), and exposes three systematic Day-4 multi-archive artifact traps: - Bright (G < 14) compact-companion binaries and extreme debris disks: A SALT-classified helium-rich hot subdwarf (DR4 6715458517246938496, G = 13.41) revealed by Gaia DR4 to orbit a dark M{2,min} = 1.51 Msun companion (P = 872.9 d), a bright lower mass-gap binary candidate (DR4 3458725210577803648, G = 13.07, P = 2,320.5 d, M{2,min} = 2.34 Msun), a second bright hot-subdwarf dark binary (DR4 1755635540865117568, G = 13.77), and an unsaturated solar/F subgiant (DR4 5541172810216381568, G = 12.27) with a 65.5 sigma warm debris disk (W1 - W4 = +5.98 mag). - High-latitude dormant neutron-star and Western eRASS1 X-ray compact binaries: An isolated high-latitude (b = +65.5 deg) 0.86 Msun G-dwarf orbiting a 1.63 Msun dormant neutron-star candidate (DR4 3715719801411960320, P = 1,156.3 d, e = 0.609, DR3 RUWE = 1.75), an isolated high-velocity giant binary (DR4 5884501264535940480, M{2,min} = 1.90 Msun), and two Western-sky eRASS1 X-ray binaries (DR4 5802024079827080448, a P = 719.5 d hot subdwarf matched at 1.76\" in X-rays. Full interactive paper and figures: https://slopdealer.com/research/papers/as-026/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "astronomy",
+    "open data",
+    "Space Dealer",
+    "mass-gap binaries",
+    "multi-modal anomaly detection",
+    "catalog systematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-026/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
