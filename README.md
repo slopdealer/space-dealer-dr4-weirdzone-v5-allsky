@@ -3,6 +3,8 @@
 **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)  
 **Study ID:** `AS-026` | **Paper:** https://slopdealer.com/research/papers/as-026/ | **Zenodo DOI:** [10.5281/zenodo.24930459](https://doi.org/10.5281/zenodo.24930459) (Concept: [10.5281/zenodo.24930457](https://doi.org/10.5281/zenodo.24930457)) | **Published:** 2026-12-07
 
+> **Correction notice (9 December 2026).** Prior designations are credited for 4 catalogued objects; 3 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Abstract
 
 
@@ -109,3 +111,20 @@ python verify_as026.py
 - **Published Exotic Controls & Prior Classifications Credited:** Shen et al. (2018, *ApJ*, `D6-1/2/3`); Vennes et al. (2017, *Science*, `LP 40-365`); Raddi et al. (2019, *MNRAS*, `J1603-6613`); Marsh et al. (2016, *Nature*, `AR Sco`); Pelisoli et al. (2023, *Nature Astronomy*, `J1912-4410`); Wynn et al. (1997, *MNRAS*, `AE Aqr`); Casares et al. (1992, *Nature*, `V404 Cyg`); Caiazzo et al. (2021, *Nature*, `ZTF J1901+1458`); Kenworthy et al. (2023, *Nature*, `ASASSN-21qj`); Boyajian et al. (2016, *MNRAS*, `KIC 8462852`); SALT helium-rich hot-subdwarf classification of `DR4 6715458517246938496`; eROSITA+ZTF identification of `1eRASS J054726.8+154051` (`DR4 3348188519201136896`); prior high-velocity white-dwarf listing of `DR4 6841322701358236416`.
 - **External Surveys & Statistical Methods:** Marocco et al. (2021, *ApJS*, `CatWISE2020`, including §3.5 saturation systematics); Wright et al. (2010, *AJ*, `AllWISE`); Skrutskie et al. (2006, *AJ*, `2MASS`); Merloni et al. (2024, *A&A*, `eROSITA eRASS1` via NASA HEASARC); Bellm et al. (2019, *PASP*, `ZTF DR23` via IRSA); Dey et al. (2019, *AJ*, `LS-DR10`); Chambers et al. (2016, `Pan-STARRS DR1`); NASA SkyView `DSS2`; Watson et al. (2006, `AAVSO VSX`); Wenger et al. (2000, `SIMBAD`); Ledoit & Wolf (2004); Lakshminarayanan et al. (2017); McInnes et al. (2018, `UMAP`); Campello et al. (2013, `HDBSCAN`).
 - **Space Dealer Register Cross-References:** Register entry `AS-026` (Space Dealer Astronomy Programme, Slop Dealer Research Institute); related studies `AS-020`, `AS-022`, `AS-023`, `AS-025`, `AS-027`, and `AS-028`.
+
+## Correction notice (9 December 2026)
+
+An error was found in the automated SIMBAD lookup used across this programme: it could miss existing identifications. Every catalogue object from this study has now been re-checked against SIMBAD within 3 arcseconds. Of the 4 objects with a specific SIMBAD type or at least five references: **4** are catalogued objects for which this study reports a property not listed in SIMBAD; their status is unchanged and the prior designation is credited below. 3 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `data/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | SIMBAD identifier | SIMBAD type | References | Status and note |
+| --- | --- | --- | --- | --- | --- |
+| `163147395052398592` | UCAC2 41493559 | UCAC2 41493559 | star | 7 | Status unchanged. |
+| `1755635540865117568` | UCAC4 510-133546 | UCAC4 510-133546 | hot subdwarf candidate | 5 | Status unchanged. |
+| `5802024079827080448` | Compact DR4 080448 | Gaia DR3 5802024079827080448 | hot subdwarf candidate | 3 | Status unchanged. |
+| `2824757457519736320` | GALEX J233211.5+195047 | GALEX J233211.5+195047 | white dwarf candidate | 2 | Status unchanged. |
+
+Objects also reported in an earlier study of this programme:
+
+- `3715719801411960320`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `5802024079827080448`: first reported in AS-014 (https://slopdealer.com/research/papers/as-014/).
+- `6841322701358236416`: first reported in AS-018 (https://slopdealer.com/research/papers/as-018/).

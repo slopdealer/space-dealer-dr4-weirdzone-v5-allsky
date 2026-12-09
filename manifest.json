@@ -2,6 +2,14 @@
   "study_id": "AS-026",
   "file_count": 15,
   "files": {
+    "LICENSE": {
+      "bytes": 45,
+      "sha256": "745e9385127c1be7f65d45d1a7c139a71e2ec797f338f41b0d60ac5078e59e4d"
+    },
+    "README.md": {
+      "bytes": 21815,
+      "sha256": "74a91d39964defe8048aa70ea1ded2ad0957e8990781a8cc52ec726056215ee7"
+    },
     "data/as026_artifact_traps_and_rediscoveries.csv": {
       "bytes": 2036,
       "sha256": "ef5fe2492aef836f62fbc2a48a0053a9378dfd7721e8e1d4bced3aa9ba373bae"
@@ -13,6 +21,10 @@
     "data/as026_summary_metrics.json": {
       "bytes": 845,
       "sha256": "e2e2e600428f7ab2f999aa851d0f722eeed6a99195178a5c337ae72e639d8150"
+    },
+    "data/prior_identifications_20261209.csv": {
+      "bytes": 1055,
+      "sha256": "609ba81247445c598e3d762245268760e0f510b5e03fc7433287c12e26e6b53f"
     },
     "data/wz5_allsky_weird_islands.csv": {
       "bytes": 799,
@@ -49,14 +61,6 @@
     "figures/gold12_cutout_contact_sheet.png": {
       "bytes": 1557453,
       "sha256": "c83ce78a2b8c4f4152c24cd4ed06eddd0f39cd187586e4f3f34bb650827290c1"
-    },
-    "LICENSE": {
-      "bytes": 45,
-      "sha256": "745e9385127c1be7f65d45d1a7c139a71e2ec797f338f41b0d60ac5078e59e4d"
-    },
-    "README.md": {
-      "bytes": 19621,
-      "sha256": "1dfac2fdac79906f3084d5cdd6b0d3b4ca54cbb9eb5da880187e8eddb4084ed5"
     },
     "verify_as026.py": {
       "bytes": 8022,

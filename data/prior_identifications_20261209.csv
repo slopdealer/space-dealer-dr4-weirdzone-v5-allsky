@@ -1,0 +1,7 @@
+gaia_dr4_source_id,name_in_study,simbad_identifier,simbad_type,simbad_references,match_arcsec,status_original,status_now,note,named_in_original_text_as,also_reported_in_earlier_study
+163147395052398592,UCAC2 41493559,UCAC2 41493559,star,7,0.1,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as UCAC2 41493559 (star, 7 references).",,
+1755635540865117568,UCAC4 510-133546,UCAC4 510-133546,hot subdwarf candidate,5,0.08,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as UCAC4 510-133546 (hot subdwarf candidate, 5 references).",,
+5802024079827080448,Compact DR4 080448,Gaia DR3 5802024079827080448,hot subdwarf candidate,3,0.17,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as Gaia DR3 5802024079827080448 (hot subdwarf candidate, 3 references).",,AS-014
+2824757457519736320,GALEX J233211.5+195047,GALEX J233211.5+195047,white dwarf candidate,2,0.55,Gold Discovery,Gold Discovery,"Catalogued in SIMBAD as GALEX J233211.5+195047 (white dwarf candidate, 2 references).",,
+3715719801411960320,,,,,,,,,,AS-014
+6841322701358236416,,,,,,,,,,AS-018
