@@ -5,6 +5,8 @@
 
 > **Correction notice (9 December 2026).** Prior designations are credited for 4 catalogued objects; 3 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `data/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
 
+> **Note (9 December 2026).** Some objects in this study have existing catalogue entries that the text does not mention. See [Further catalogue entries](#further-catalogue-entries-9-december-2026) below.
+
 ## Abstract
 
 
@@ -91,6 +93,16 @@ Three practical priorities and honest boundaries govern follow-up:
 2. **Community Quality Filters:** Applying `rv_expected_sig_to_noise >= 3.0`, `w3nm >= 5`, and `W1 >= 9.8` prevents all three multi-archive false-positive mechanisms documented here from contaminating Gaia DR4 velocity and mid-IR searches (codified directly as upfront gates in `AS-027`).
 3. **Physical Survey Limits:** `ZTF J1901+1458` sits honestly at `92.28%` (`Z_M1 = 2.37`) and `KIC 8462852` remained quiet during Gaia DR4's 2014-2020 epoch window, reflecting truthful non-overfitted calibration.
 
+
+## Further catalogue entries (9 December 2026)
+
+The SIMBAD re-check recorded elsewhere in this file searched within 3 arcseconds of the Gaia 2016 position. That radius misses stars with large proper motions, and that re-check did not include the variable-star catalogues. A further check run on the same day found the additional entries below. The check searched SIMBAD at the year-2000 position of each star and matched positions against AAVSO VSX, the ASAS-SN variable star catalogue, the ZTF catalogue of periodic variables (Chen et al. 2020) and the Multiple Star Catalog (Tokovinin 2018).
+
+Where the text above describes one of these objects as uncatalogued, new, absent from VSX or unclassified, this table supersedes that description. The measurements reported in this study are not changed by this section.
+
+| Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
+|---|---|---|---|---|---|
+| `6841322701358236416` | Extreme-WD DR4 236416 | Gaia DR3 6841322701358236416 | SIMBAD | white dwarf candidate; 3 references | 0.00 |
 
 ## 5. Data Availability and Reproducibility
 
