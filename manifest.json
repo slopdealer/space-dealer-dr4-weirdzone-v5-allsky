@@ -1,6 +1,6 @@
 {
   "study_id": "AS-026",
-  "file_count": 15,
+  "file_count": 17,
   "files": {
     "LICENSE": {
       "bytes": 45,
@@ -65,6 +65,10 @@
     "verify_as026.py": {
       "bytes": 8022,
       "sha256": "8f5ec60e144e521c2f69ea2cd23b8d016da9b6ec782c3b0c26191f59dd1ba2db"
+    },
+    "data/catalogue_audit_20261211.csv": {
+      "bytes": 311,
+      "sha256": "d107138881f600398d4d1979248740bc144c95281f2ee431796466bccb2d969d"
     }
   }
 }
