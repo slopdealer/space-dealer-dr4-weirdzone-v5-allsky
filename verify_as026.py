@@ -1,4 +1,4 @@
-"""Standalone zero-dependency Python stdlib 16-check verifier for AS-026 (WeirdZone v5)."""
+"""Standalone zero-dependency Python stdlib 18-check verifier for AS-026 (WeirdZone v5)."""
 from __future__ import annotations
 
 import csv
@@ -119,6 +119,23 @@ def main() -> int:
 
     # 15. Artifact traps & blind rediscoveries transparently documented
     add("15_traps_and_rediscoveries_logged", len(traps) >= 8, f"logged_rows={len(traps)}")
+
+    # 17. Proper-motion SIMBAD counterpart is present in both published catalogs.
+    corrected = [r for r in gold if r["source_id"] == "6841322701358236416"]
+    corrected_auto = [r for r in auto if r["source_id"] == "6841322701358236416"]
+    pm_rows = load_csv("data/proper_motion_simbad_recheck_20261211.csv")
+    pm_ok = (len(corrected) == len(corrected_auto) == len(pm_rows) == 1
+             and corrected[0]["simbad_id"] == "Gaia DR3 6841322701358236416"
+             and corrected[0]["simbad_otype"] == "WD?" and corrected[0]["simbad_nbref"] == "3"
+             and corrected_auto[0]["simbad_id"] == corrected[0]["simbad_id"]
+             and corrected_auto[0]["simbad_otype"] == "WD?" and corrected_auto[0]["simbad_nbref"] == "3"
+             and corrected_auto[0]["simbad_nbref_le_1"] == "False"
+             and abs(float(pm_rows[0]["simbad_separation_arcsec"]) - 0.0010244920259694) < 1e-12)
+    add("17_proper_motion_simbad_counterpart", pm_ok, "Gaia DR3 6841322701358236416, WD?, 3 refs, 0.0010245 arcsec")
+
+    # 18. Low-reference boolean is the explicit SIMBAD nbref <= 1 criterion.
+    lowref_ok = all((r["simbad_nbref_le_1"] == "True") == (int(float(r["simbad_nbref"])) <= 1) for r in auto)
+    add("18_simbad_low_reference_flag", lowref_ok, f"{sum(r['simbad_nbref_le_1'] == 'True' for r in auto)}/{len(auto)} rows satisfy nbref <= 1")
 
     # 16. Publication figures & contact sheet exist and are non-trivial PNGs
     figs = ["figures/fig1_weirdzone_v5_architecture_and_benchmarks.png", "figures/fig2_weirdzone_v5_five_islands_and_discoveries.png", "figures/gold12_cutout_contact_sheet.png"]

@@ -1,22 +1,22 @@
 {
   "study_id": "AS-026",
-  "file_count": 17,
+  "file_count": 18,
   "files": {
     "LICENSE": {
       "bytes": 45,
       "sha256": "745e9385127c1be7f65d45d1a7c139a71e2ec797f338f41b0d60ac5078e59e4d"
     },
     "README.md": {
-      "bytes": 27664,
-      "sha256": "13eb1566cffb32e5fa5ecba199c6f69a2e8e4f80be20835771e00434cc170952"
+      "bytes": 28528,
+      "sha256": "7f7ade2505a12437dc517992e5a50c6daaded09efee12b3aaddf53028dc79225"
     },
     "data/as026_artifact_traps_and_rediscoveries.csv": {
       "bytes": 2036,
       "sha256": "ef5fe2492aef836f62fbc2a48a0053a9378dfd7721e8e1d4bced3aa9ba373bae"
     },
     "data/as026_gold_12_discoveries.csv": {
-      "bytes": 5850,
-      "sha256": "491c8601bcb07d29b8adf7e6d273d91121b642adccd8638c4eb36416c37757bf"
+      "bytes": 5961,
+      "sha256": "81a2abd2a6d9faa31857fe1cd2f05fb3ad6fc4e7d5eff41fa95485ce046fbe99"
     },
     "data/as026_summary_metrics.json": {
       "bytes": 845,
@@ -35,8 +35,8 @@
       "sha256": "07428bde0fedb0d37f691394a5a1fc8ab122934633ff527ee97749d1902e031f"
     },
     "data/wz5_stage5_combined_autopsy.csv": {
-      "bytes": 45296,
-      "sha256": "aa4fd29549b0375db4c41e22bcb33e479dc4b9451555702b73309db4f8e827f6"
+      "bytes": 45330,
+      "sha256": "3c66df94306e8cc14ab8123d7c540afa02d184efd9f3a94748a01c926435b3bc"
     },
     "data/wz5_synthetic_7class_benchmark.csv": {
       "bytes": 703,
@@ -63,12 +63,16 @@
       "sha256": "c83ce78a2b8c4f4152c24cd4ed06eddd0f39cd187586e4f3f34bb650827290c1"
     },
     "verify_as026.py": {
-      "bytes": 8022,
-      "sha256": "8f5ec60e144e521c2f69ea2cd23b8d016da9b6ec782c3b0c26191f59dd1ba2db"
+      "bytes": 9378,
+      "sha256": "a14d5fb9a54e8eef4b9106bc00dacdabf32a5650f4a9f173a978c0b5a99c5775"
     },
     "data/catalogue_audit_20261211.csv": {
       "bytes": 311,
       "sha256": "d107138881f600398d4d1979248740bc144c95281f2ee431796466bccb2d969d"
+    },
+    "data/proper_motion_simbad_recheck_20261211.csv": {
+      "bytes": 609,
+      "sha256": "a4506c834674008dcfae5df06742369b7ba0966e36d99dae17bc1c1a5e172be9"
     }
   }
 }

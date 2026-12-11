@@ -43,7 +43,7 @@ Vetting `110` non-VSX candidates outside `gaiadr4.bh_two_body_orbit`, `AS-020`, 
 - **High-Latitude & Isolated Dormant Compact-Object Binaries (`0` SIMBAD, `n10 = 0`):** `DR4 3715719801411960320` (`G = 15.62`, `b = +65.5 deg`, `LS-DR10`), a `0.86 M_sun` G-dwarf orbiting a `1.63 M_sun` (`M_{2,min} = 1.84 M_sun` dark limit) dormant neutron-star candidate (`P = 1,156.3 d`, `e = 0.609`, `sig = 22.1`, `gof = +0.58`, `tuwe = 0.975`, `f(M) = 0.854 M_sun`, `DR3 RUWE = 1.75`); and `DR4 5884501264535940480` (`G = 15.38`, `m1 = 1.27 M_sun`, `DSS2-Red`), a high-velocity giant in a `P = 1,465.1 d` (`e = 0.543`, `sig = 19.4`, `gof = +1.59`, `f(M) = 0.682 M_sun`, `M_{2,min} = 1.90 M_sun`) dark-companion orbit.
 - **Western-Sky `eROSITA eRASS1` X-Ray Compact Binaries:** `DR4 5802024079827080448` (`G = 16.31`, `M_G0 = 4.79`, `BP-RP0 = -0.33`, `HS?` 3 refs, `LS-DR10`; its two `G > 20` visual neighbors are unrelated background stars with distinct proper motions), a hot subdwarf in a `P = 719.5 d` (`e = 0.098`, `sig = 14.2`, `tuwe = 1.01`, `f(M) = 0.582 M_sun`, `M_{2,min} = 1.15 M_sun`) orbit with a coincident `1.76"` `eRASS1` X-ray counterpart (`F_X = 3.40e-14 erg s^-1 cm^-2`); and `DR4 5307493917522355840` (`G = 17.26`, `0` SIMBAD, `b = -2.7 deg`), a `0.45 M_sun` K/M dwarf orbiting a dark `1.01 M_sun` companion (`P = 853.5 d`, `e = 0.675`, `sig = 13.1`, `gof = -1.43`, `DR3 RUWE = 1.50`) paired with coherent optical variability (`dG = 0.15 mag`) and an `eRASS1` X-ray source (`2.24e-14 erg s^-1 cm^-2` at `6.07"`, noting low-latitude Galactic-plane crowding `n10 = 7` fainter stars `>= 1.5 mag`).
 - **Dusty Eruptors & Isolated Coupled Dippers (`n10 = 0`):** `DR4 418323599821722240` (`G = 16.75`, `0` SIMBAD, `PS1-gri`, `S_joint = 4.38`, `99.98th` pct), pairing unsaturated `W1 = 11.58` with `61.2 sigma` `37/37`-frame `W3 = 7.92`, `41.7 sigma` `W4 = 5.01` (`W1 - W4 = +6.57 mag`, `AllWISE var_flg = 6643`), Gaia `dG = 1.03 mag` (`pearson = 0.87`), and `ZTF DR23 dr = 1.435 mag`; and `DR4 163147395052398592` (`G = 15.66`, `UCAC2 41493559`, `*` 7 refs, `PS1-gri`), an `AAAA 0000` warm-dust star (`W1 - W3 = +3.23 mag` at `43.6 sigma` across `12/12` frames, `W1 - W4 = +4.95 mag`) with synchronized `dG = 0.40 mag` multi-band dimming (`r_bp/g = 1.01`, `r_rp/g = 1.01`, `pearson = 0.85`).
-- **Extreme-XP & Pure-Astrometry High-Velocity White Dwarfs (`n10 = 0`, `gf21_pwd >= 0.994`):** `DR4 2824757457519736320` (`G = 19.22`, `GALEX J233211.5+195047`, `WD?` 2 refs, `M_G0 = 11.40`, `BP-RP0 = -0.08`, `Teff = 13,750 K`), exhibiting `neuron_uca_dist = 8.63e-4` (more than `2x` `ZTF J1901+1458`) plus `ZTF DR23 dr = 0.430 mag` variability across `2,047` epochs; and `DR4 6841322701358236416` (`G = 19.12`, `0` SIMBAD, `LS-DR10`, `M_G0 = 11.43`, `BP-RP0 = +0.04`, prior high-velocity white-dwarf catalog listing credited), with `14.0 sigma` parallax (`DR4 - DR3 = -0.02 sigma`), `pm = 321.5 mas/yr` (`v_tan = 548.4 km/s`, retrograde `V = -281`, `W = -174 km/s` purely from astrometry), and `ZTF dr = 0.414 mag`.
+- **Extreme-XP & Pure-Astrometry High-Velocity White Dwarfs (`n10 = 0`, `gf21_pwd >= 0.994`):** `DR4 2824757457519736320` (`G = 19.22`, `GALEX J233211.5+195047`, `WD?` 2 refs, `M_G0 = 11.40`, `BP-RP0 = -0.08`, `Teff = 13,750 K`), exhibiting `neuron_uca_dist = 8.63e-4` (more than `2x` `ZTF J1901+1458`) plus `ZTF DR23 dr = 0.430 mag` variability across `2,047` epochs; and `DR4 6841322701358236416` (`G = 19.12`, SIMBAD Gaia DR3 6841322701358236416 (`WD?`, 3 references; `0.0010"` at the propagated J2000 position), `LS-DR10`, `M_G0 = 11.43`, `BP-RP0 = +0.04`, prior high-velocity white-dwarf catalog listing credited), with `14.0 sigma` parallax (`DR4 - DR3 = -0.02 sigma`), `pm = 321.5 mas/yr` (`v_tan = 548.4 km/s`, retrograde `V = -281`, `W = -174 km/s` purely from astrometry), and `ZTF dr = 0.414 mag`.
 
 ![Figure 1: Five coherent all-sky anomaly populations resolved across 8,719 high-surprise Gaia DR4 stars and discovery diagnostics](figures/fig2_weirdzone_v5_five_islands_and_discoveries.png)
 
@@ -108,7 +108,7 @@ Where the text above describes one of these objects as uncatalogued, new, absent
 
 | Gaia DR4 source ID | Name used in this study | Existing entry | Catalogue | Listed type | Separation (arcsec) |
 |---|---|---|---|---|---|
-| `6841322701358236416` | Extreme-WD DR4 236416 | Gaia DR3 6841322701358236416 | SIMBAD | white dwarf candidate; 3 references | 0.00 |
+| `6841322701358236416` | Extreme-WD DR4 236416 | Gaia DR3 6841322701358236416 | SIMBAD | white dwarf candidate; 3 references | 0.0010 |
 
 ## 5. Data Availability and Reproducibility
 
@@ -167,3 +167,10 @@ Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object
 | --- | --- | --- | --- |
 | `5802024079827080448` | Compact DR4 080448 | Gold Discovery | Also in the Gentile Fusillo et al. (2021) white dwarf catalogue as WDJ171351.56-745538.48, with a white dwarf probability of only 0.03, which supports the hot subdwarf reading. |
 
+## Proper-motion SIMBAD recheck (11 December 2026)
+
+Propagating the Gaia DR4 position for `6841322701358236416` to J2000 recovered its SIMBAD entry, Gaia DR3 6841322701358236416 (`WD?`, 3 references), at `0.0010245"`. The published-coordinate lookup had returned no match. The Gold-12 and Stage 5 rows now carry the identifier and reference count; this catalogue correction does not change the measurements or ranking. Machine-readable check: `data/proper_motion_simbad_recheck_20261211.csv`.
+
+| Gaia DR4 source ID | SIMBAD identifier | Type | References | J2000 lookup position (deg) | Separation (arcsec) |
+| --- | --- | --- | ---: | --- | ---: |
+| `6841322701358236416` | Gaia DR3 6841322701358236416 | `WD?` | 3 | `322.488530654764, -15.879797105858` | `0.0010245` |
