@@ -169,7 +169,7 @@ Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object
 
 ## Proper-motion SIMBAD recheck (11 December 2026)
 
-Propagating the Gaia DR4 position for `6841322701358236416` to J2000 recovered its SIMBAD entry, Gaia DR3 6841322701358236416 (`WD?`, 3 references), at `0.0010245"`. The published-coordinate lookup had returned no match. The Gold-12 and Stage 5 rows now carry the identifier and reference count; this catalogue correction does not change the measurements or ranking. Machine-readable check: `data/proper_motion_simbad_recheck_20261211.csv`.
+Propagating the Gaia DR4 position for `6841322701358236416` to J2000 recovered its SIMBAD entry, Gaia DR3 6841322701358236416 (`WD?`, 3 references), at `0.0010245"`. The published-coordinate lookup had returned no match. The Gold-12 and Stage 5 rows now carry the identifier and reference count. The Stage 5 low-reference flag is named `simbad_nbref_le_1` and is false for this three-reference source. This catalogue correction does not change the measurements or ranking. Machine-readable check: `data/proper_motion_simbad_recheck_20261211.csv`.
 
 | Gaia DR4 source ID | SIMBAD identifier | Type | References | J2000 lookup position (deg) | Separation (arcsec) |
 | --- | --- | --- | ---: | --- | ---: |

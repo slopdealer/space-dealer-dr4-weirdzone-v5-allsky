@@ -7,8 +7,8 @@
       "sha256": "745e9385127c1be7f65d45d1a7c139a71e2ec797f338f41b0d60ac5078e59e4d"
     },
     "README.md": {
-      "bytes": 28528,
-      "sha256": "7f7ade2505a12437dc517992e5a50c6daaded09efee12b3aaddf53028dc79225"
+      "bytes": 28634,
+      "sha256": "2e4ddf5a0766cd781f6de2a07ec9fbaca25bfc9a4932bcc31d07a84164201ecd"
     },
     "data/as026_artifact_traps_and_rediscoveries.csv": {
       "bytes": 2036,
@@ -63,8 +63,8 @@
       "sha256": "c83ce78a2b8c4f4152c24cd4ed06eddd0f39cd187586e4f3f34bb650827290c1"
     },
     "verify_as026.py": {
-      "bytes": 9378,
-      "sha256": "a14d5fb9a54e8eef4b9106bc00dacdabf32a5650f4a9f173a978c0b5a99c5775"
+      "bytes": 9379,
+      "sha256": "311629da817c0caa0843e0292025f56335368c28754eb4bbcf524f69d014651c"
     },
     "data/catalogue_audit_20261211.csv": {
       "bytes": 311,

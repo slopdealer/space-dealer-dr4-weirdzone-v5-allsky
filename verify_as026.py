@@ -120,6 +120,11 @@ def main() -> int:
     # 15. Artifact traps & blind rediscoveries transparently documented
     add("15_traps_and_rediscoveries_logged", len(traps) >= 8, f"logged_rows={len(traps)}")
 
+    # 16. Publication figures & contact sheet exist and are non-trivial PNGs
+    figs = ["figures/fig1_weirdzone_v5_architecture_and_benchmarks.png", "figures/fig2_weirdzone_v5_five_islands_and_discoveries.png", "figures/gold12_cutout_contact_sheet.png"]
+    figs_ok = all((ROOT / f).exists() and (ROOT / f).stat().st_size > 100_000 for f in figs)
+    add("16_publication_figures_present", figs_ok, f"figures={len(figs)}")
+
     # 17. Proper-motion SIMBAD counterpart is present in both published catalogs.
     corrected = [r for r in gold if r["source_id"] == "6841322701358236416"]
     corrected_auto = [r for r in auto if r["source_id"] == "6841322701358236416"]
@@ -137,10 +142,6 @@ def main() -> int:
     lowref_ok = all((r["simbad_nbref_le_1"] == "True") == (int(float(r["simbad_nbref"])) <= 1) for r in auto)
     add("18_simbad_low_reference_flag", lowref_ok, f"{sum(r['simbad_nbref_le_1'] == 'True' for r in auto)}/{len(auto)} rows satisfy nbref <= 1")
 
-    # 16. Publication figures & contact sheet exist and are non-trivial PNGs
-    figs = ["figures/fig1_weirdzone_v5_architecture_and_benchmarks.png", "figures/fig2_weirdzone_v5_five_islands_and_discoveries.png", "figures/gold12_cutout_contact_sheet.png"]
-    figs_ok = all((ROOT / f).exists() and (ROOT / f).stat().st_size > 100_000 for f in figs)
-    add("16_publication_figures_present", figs_ok, f"figures={len(figs)}")
 
     passed = sum(1 for _, ok, _ in checks if ok)
     for name, ok, detail in checks:
