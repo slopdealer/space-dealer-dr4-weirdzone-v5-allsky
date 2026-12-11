@@ -11,6 +11,8 @@
 
 > **Standard checks notice (9 December 2026).** Notes are added for 3 objects. See the [notice in this file](#standard-checks-notice-9-december-2026) and `data/standard_checks_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.2.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `data/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Abstract
 
 
@@ -154,3 +156,14 @@ Every catalogue object of this programme has been re-examined with a set of stan
 | `1755635540865117568` | UCAC4 510-133546 | Unchanged: Under Review (Known Object) | This star is the identified central star of the possible planetary nebula Fr 2-15 (Chornay and Walton 2021); the binary orbit is new but its companion mass is not established. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 15.6 against 46.4 needed), so it is a lower-confidence orbit. |
 | `5802024079827080448` | Compact DR4 080448 | Unchanged: Gold Discovery | Listed as a hot subdwarf candidate by Geier et al. (2019) and Culpan et al. (2022); the orbit falls below the published parallax reliability cut (S/N 10.8 against 27.8 needed). The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 10.8 against 27.8 needed), so it is a lower-confidence orbit. |
 | `6715458517246938496` | Compact DR4 938496 | Unchanged: Under Review (No Velocity Constraint) | Catalogued in SIMBAD as Gaia DR3 6715458517246938496 (star, 1 reference). Listed in the hot subdwarf catalogues of Culpan et al. (2022); the dark-companion mass assumed a subdwarf primary that the Gaia DR4 luminosity and parallax do not support, and the orbit fails the published parallax reliability cut. The Gaia orbit does not meet the Halbwachs et al. (2023) reliability cuts, which were set for the previous Gaia release (parallax significance 11.2 against 22.9 needed), so it is a lower-confidence orbit. Its absolute magnitude after any allowed extinction is 1.4 to 2.1 (BP-RP0 -0.60 to -0.24), outside the M_G0 between 3 and 5.5 with (BP-RP)0 below 0 expected for a hot subdwarf by more than 3 sigma. |
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `data/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `5802024079827080448` | Compact DR4 080448 | Gold Discovery | Also in the Gentile Fusillo et al. (2021) white dwarf catalogue as WDJ171351.56-745538.48, with a white dwarf probability of only 0.03, which supports the hot subdwarf reading. |
+
